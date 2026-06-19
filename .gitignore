@@ -486,8 +486,20 @@ dist/
 .env.local
 .env.*.local
 
+# Зависимости Frontend
 node_modules/
 dist/
-.env
+
+# Файлы сборки Backend (C#)
 bin/
 obj/
+.vs/
+*.user
+
+# Локальные настройки и переменные окружения
+.env
+.env.local
+
+# Базы данных и файлы кэша (чтобы не затереть чужие данные)
+quizzes.json
+results.json
